@@ -94,6 +94,7 @@ TitleScene → ルール選択 → MainScene
 ```bash
 npm run dev          # 開発サーバー (http://localhost:3000/cee-lo-rings/)
 npm run build        # プロダクションビルド (tsc + vite build)
+npm run test         # 単体テスト (vitest、src/game/*.test.ts)
 npm run preview      # ビルド成果物を local プレビュー
 npm run lint         # ESLint
 npm run format       # Prettier

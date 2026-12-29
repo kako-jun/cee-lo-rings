@@ -324,20 +324,13 @@ async brake(_speed: number): Promise<void> {
 
 ### 単体テスト
 
-`rule.ts` / `rolls.ts` は純粋関数なので、フレームワーク非依存で書ける:
+vitest を導入済み（`npm run test`）。`rule.ts` / `rolls.ts` の純粋関数に対する境界値テストが `src/game/rolls.test.ts` / `src/game/rule.test.ts` にある:
 
-```typescript
-import { Rule } from './rule'
+- `rolls.ts`: 全役（Multi / Me / Kabu）の judge 真理値表と calcGain
+- `Rule.calcScores` / `getStep` / `calcCurrentScores` / `addComboScore`: 評価順序（Me → Kabu → Multi）、±9999 クランプ、revolution 反転、コンボ倍率（最大 10 倍）
+- `Rule.calcTuples` / `getReaches` / `getZoneRolls` / `getNextSpeed` / `getTime` / `isAchieved`: ライン構成・境界値
 
-describe('Rule.calcScores', () => {
-  it('should detect pinzoro', () => {
-    const tuples = [[1, 1, 1]]
-    const mods = [3]
-    const scores = Rule.calcScores(tuples, mods, false)
-    expect(scores[0].won).toBe(true)
-  })
-})
-```
+乱数系（`Rule.shuffle` / `getTripleSevenEffect` の `Math.random` 直呼び）は RNG 注入口が無いため未対象。扱う場合は RNG 引数化が先。
 
 ### 統合テスト（手動）
 
