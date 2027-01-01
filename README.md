@@ -1,5 +1,10 @@
 # Tin! Tilo! Rings!
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-44bbe327&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-44bbe327&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 チンチロリン（Cee-lo）をベースにした3リール回転式ゲーム。
 
 ## 遊び方
